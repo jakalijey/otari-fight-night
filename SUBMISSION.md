@@ -278,4 +278,4 @@ we would want next is the per-row trace above, so a bad answer can be traced to 
 
 ## 4. Video
 
-(link goes here)
+https://youtu.be/Sy0jGzAD310 (1:39): the team file, `make fight` on seed 20261128, the card, and why the team is split this way. Voice is mine.
